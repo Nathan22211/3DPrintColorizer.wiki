@@ -64,4 +64,17 @@ If you don't have those spare, or you **don't have an Ender 3**, you can mount t
 ![rack_ties](https://user-images.githubusercontent.com/35241068/163795297-089b2dc3-b75d-4bb7-87e4-cb554bbe0a9c.jpg)
 _rack mounted with zip ties_
 
+It's important to note that when mounting the pen rack you need to make sure that a pen sitting in the holder can be easily slid in and out of the individual holders. If not, you need to reposition the rack till it fits
+![penPos1B](https://user-images.githubusercontent.com/35241068/163844692-64b5bfd9-a35d-4631-ba6f-5cd477002dc4.jpg)
+_first pen position_
+![penPosLast](https://user-images.githubusercontent.com/35241068/163844731-95e6190c-4c53-4adc-8993-2847b50dc017.jpg)
+_last pen position_
 
+To reduce stress on the bowden tube, it's advised to place the rack as far to the left as possible.
+
+## Tuning the Z-axis speed
+
+***
+When changing the pens the print head does a lot of Z travel, far more than normal. To greatly speed up the painting process, it's advised to increase your printer's max Z-axis speed. Where this setting is varies by printer and firmware build but is usually under your configuration menu, make sure to save the setting as well.
+
+It's important to note that this can cause the Z rod to squeal when moving downward. In this case, you may want to spray some WD40 on your Z rod or put some grease on it.
