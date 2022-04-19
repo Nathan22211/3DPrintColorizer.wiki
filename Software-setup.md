@@ -28,4 +28,24 @@ The **"Interlace colors"** parameter changes the way the layers are painted to w
 _left: interlaced colors. right: non interlaced colors_
 
 ## Configuring the printing profile
-To start printing right away, you can start by using the Cura profile in the software folder. To import Cura profiles
+To start printing right away, you can start by using the Cura profile in the software folder. To import Cura profiles go to _Preferences->Configure Cura->Profiles_ and click on _import_
+
+When making your own profile, the following settings are important
+|Property|Recommended value|Description|
+|---|---|---|
+|Realavive Extrusion|True|The plugin only works with this activated|
+|Combing Mode|All| |
+|Wall line count|2|We can reduce this to 2 since we only need to paint 2 walls. This is enough and we'll compensate for the loss in stability with some support walls|
+|Infill density|40% or greater|Since layer adhesion is worse for the painted parts, we need to improve it with more infill|
+|Extra infill wall count|5|These walls print quicker than the outer walls and compensate for the loss in "real" walls|
+|Printing temperature|Low|Low temperatures are advised to reduce oozing when the extruder is idle|
+|Outer wall speed|10-15 mm/s|This should be greatly reduced to improve layer adhesion|
+|Top/Bottom speed|30 mm/s|To should be greatly reduced to improve layer adhesion|
+|Enable Retraction|True| |
+|Retract at Layer Change|True| |
+|Retract before outer wall|True|This needs to be on. Otherwise, the pens will draw over each other|
+|Build plate adhesion extruder|Extruder 1|We don't want to paint the adhesion lines|
+Do note that the option called _"copy all changed values to all extruders"_ seems to be broken. You'll have to copy each value individually with _"copy value to all extruders."_
+
+
+
