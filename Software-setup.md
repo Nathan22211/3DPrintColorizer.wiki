@@ -53,7 +53,7 @@ Do note that the option called _"copy all changed values to all extruders"_ seem
 
 |setting|extruder|value|description|
 |---|---|---|---|
-|skirt line count|2-7|0|disables unnecessary skirts*|
+|top/bottom layers|2-7|0|reduces the amount of layers fully painted, improving adhesion*|
 |print speed|2-7|30 mm\s| reducing jerking of the markers in the holder|
 
 
