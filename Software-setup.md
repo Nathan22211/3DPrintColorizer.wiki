@@ -45,7 +45,17 @@ When making your own profile, the following settings are important
 |Retract at Layer Change|True| |
 |Retract before outer wall|True|This needs to be on. Otherwise, the pens will draw over each other|
 |Build plate adhesion extruder|Extruder 1|We don't want to paint the adhesion lines|
+
 Do note that the option called _"copy all changed values to all extruders"_ seems to be broken. You'll have to copy each value individually with _"copy value to all extruders."_
+
+## Experimental/Untested settings
+* _untested_
+
+|setting|extruder|value|description|
+|---|---|---|---|
+|skirt line count|2-7|0|disables unnecessary skirts*|
+|print speed|2-7|30 mm\s| reducing jerking of the markers in the holder|
+
 
 
 
